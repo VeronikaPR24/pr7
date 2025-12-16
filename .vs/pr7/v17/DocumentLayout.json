@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\bin\\Debug\\net8.0-windows\\Pacients\\P_3488756.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:pr7\\bin\\Debug\\net8.0-windows\\Pacients\\P_3488756.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|c:\\users\\konfetkakrasotka\\desktop\\\u0442\u0440\u043F\u043E\\pr7\\pr7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|solutionrelative:pr7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|c:\\users\\konfetkakrasotka\\desktop\\\u0442\u0440\u043F\u043E\\pr7\\pr7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|solutionrelative:pr7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|c:\\users\\konfetkakrasotka\\desktop\\\u0442\u0440\u043F\u043E\\pr7\\pr7\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|solutionrelative:pr7\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|c:\\users\\konfetkakrasotka\\desktop\\\u0442\u0440\u043F\u043E\\pr7\\pr7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADB3136B-43BB-4D57-91F5-8BE1ED510E55}|pr7\\pr7.csproj|solutionrelative:pr7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 198,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\Doctor.cs",
+              "RelativeDocumentMoniker": "pr7\\Doctor.cs",
+              "ToolTip": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\Doctor.cs",
+              "RelativeToolTip": "pr7\\Doctor.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv2sAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:13:24.029Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P_3488756.json",
+              "DocumentMoniker": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\bin\\Debug\\net8.0-windows\\Pacients\\P_3488756.json",
+              "RelativeDocumentMoniker": "pr7\\bin\\Debug\\net8.0-windows\\Pacients\\P_3488756.json",
+              "ToolTip": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\bin\\Debug\\net8.0-windows\\Pacients\\P_3488756.json",
+              "RelativeToolTip": "pr7\\bin\\Debug\\net8.0-windows\\Pacients\\P_3488756.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T11:54:37.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pr7\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAIwIIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:15:15.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pr7\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\MainWindow.xaml",
+              "RelativeToolTip": "pr7\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T17:05:41.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\Pacient.cs",
+              "RelativeDocumentMoniker": "pr7\\Pacient.cs",
+              "ToolTip": "C:\\Users\\konfetkakrasotka\\Desktop\\\u0422\u0420\u041F\u041E\\pr7\\pr7\\Pacient.cs",
+              "RelativeToolTip": "pr7\\Pacient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:15:53.84Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

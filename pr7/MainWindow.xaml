@@ -1,0 +1,276 @@
+﻿<Window x:Class="pr7.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr7"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="800">
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Column="0">
+
+            <StackPanel Width="240" Height="210" DockPanel.Dock="Top" HorizontalAlignment="Left" Margin="5" Background="AliceBlue">
+                <Label Margin="2">Добавление пользователя:</Label>
+
+                <Grid Margin="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">ID пользователя</Label>
+                    <Label Grid.Row="0" Grid.Column="1" Height="21" FontSize="10" Content="{Binding GeneratedDoctorId}" VerticalAlignment="Center"></Label>
+
+                    <Label Grid.Row="1" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Фамилия</Label>
+                    <TextBox Grid.Row="1" Grid.Column="1" Height="20"
+                             Text="{Binding NewDoctor.LastName, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="2" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Имя</Label>
+                    <TextBox Grid.Row="2" Grid.Column="1" Height="20" 
+                             Text="{Binding NewDoctor.Name, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="3" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Отчество</Label>
+                    <TextBox Grid.Row="3" Grid.Column="1" Height="20" 
+                             Text="{Binding NewDoctor.MiddleName, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="4" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Специализация</Label>
+                    <TextBox Grid.Row="4" Grid.Column="1" Height="20"
+                             Text="{Binding NewDoctor.Specialisation, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="5" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Пароль</Label>
+                    <TextBox Grid.Row="5" Grid.Column="1" Height="20" 
+                             Text="{Binding NewDoctor.Password, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="6" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Подтверждение пароля</Label>
+                    <TextBox Grid.Row="6" Grid.Column="1" Height="20" 
+                             Text="{Binding ConfirmPassword, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+                </Grid>
+
+                <Button Width="230" Height="20" Margin="2" Click="AddDoctor_Click">Добавить</Button>
+            </StackPanel>
+
+            <StackPanel Width="240" Height="100" DockPanel.Dock="Top" HorizontalAlignment="Left" Margin="5" Background="AliceBlue">
+                <Label Margin="2">Вход:</Label>
+
+                <Grid Margin="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">ID пользователя</Label>
+                    <TextBox Grid.Row="0" Grid.Column="1" Height="20" 
+                             Text="{Binding LoginId, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="1" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Пароль</Label>
+                    <TextBox Grid.Row="1" Grid.Column="1" Height="20" 
+                             Text="{Binding LoginPassword, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                             VerticalAlignment="Center"></TextBox>
+                </Grid>
+
+                <Button Width="230" Height="20" Margin="2" Click="LoginDoctor_Click">Вход</Button>
+            </StackPanel>
+
+            <StackPanel Width="240" Height="180" DockPanel.Dock="Top" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5" Background="AliceBlue">
+                <Label Margin="2">Информация о пользователе:</Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentDoctor.Id}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentDoctor.LastName}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentDoctor.Name}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentDoctor.MiddleName}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentDoctor.Specialisation}"></Label>
+            </StackPanel>
+
+        </DockPanel>
+
+        <DockPanel Grid.Column="1">
+
+            <StackPanel Width="240" Height="80" DockPanel.Dock="Top" HorizontalAlignment="Center" Margin="5" Background="AliceBlue">
+                <Label>Поиск:</Label>
+
+                <Grid Margin="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">ID пациента</Label>
+                    <TextBox Grid.Row="0" Grid.Column="1" Height="20" 
+                             Text="{Binding SearchPacientId, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+                </Grid>
+
+                <Button Width="230" Height="20" Margin="2" Click="SearchPacient_Click" IsEnabled="{Binding IsDoctorActive}">Поиск</Button>
+            </StackPanel>
+
+            <StackPanel Width="240" Height="310" DockPanel.Dock="Top" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="5" Background="AliceBlue">
+                <Label Margin="2">Информация о пациенте:</Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.Id}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.LastName}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.Name}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.MiddleName}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.Birthday}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.LastAppointment}"></Label>
+                <Label Height="25" Margin="2" Content="{Binding CurrentPacient.LastDoctorId}"></Label>
+
+                <Grid Margin="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Диагноз</Label>
+                    <TextBox Grid.Row="0" Grid.Column="1" Height="20"
+                             Text="{Binding CurrentPacient.Diagnosis, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="1" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Рекомендации</Label>
+                    <TextBox Grid.Row="1" Grid.Column="1" Height="20" FontSize="10"
+                             Text="{Binding CurrentPacient.Recomendations, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+                </Grid>
+
+                <Button Width="230" Height="20" Margin="2" Click="SafePacient_Click" IsEnabled="{Binding IsDoctorActive}">Сохранить</Button>
+            </StackPanel>
+        </DockPanel>
+
+        <DockPanel Grid.Column="2">
+
+            <StackPanel Width="240" Height="170" DockPanel.Dock="Top" VerticalAlignment="Top" Margin="5" Background="AliceBlue">
+                <Label Margin="2">Добавление пациента:</Label>
+
+                <Grid Margin="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">ID пациента</Label>
+                    <Label Grid.Row="0" Grid.Column="1" Height="21" FontSize="10" Content="{Binding GeneratedPacientId}" VerticalAlignment="Center"></Label>
+
+                    <Label Grid.Row="1" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Фамилия</Label>
+                    <TextBox Grid.Row="1" Grid.Column="1" Height="20" 
+                             Text="{Binding NewPacient.LastName, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="2" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Имя</Label>
+                    <TextBox Grid.Row="2" Grid.Column="1" Height="20" 
+                             Text="{Binding NewPacient.Name, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="3" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Отчество</Label>
+                    <TextBox Grid.Row="3" Grid.Column="1" Height="20" 
+                             Text="{Binding NewPacient.MiddleName, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="4" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Дата рождения</Label>
+                    <DatePicker Grid.Row="4" Grid.Column="1" Height="20" 
+                                Text="{Binding NewPacient.Birthday, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                                IsEnabled="{Binding IsDoctorActive}"
+                                VerticalAlignment="Center"></DatePicker>
+                </Grid>
+
+                <Button Width="230" Height="20" Margin="2" Click="AddPacient_Click" IsEnabled="{Binding IsDoctorActive}">Добавить</Button>
+            </StackPanel>
+
+            <StackPanel Width="240" Height="170" DockPanel.Dock="Top" VerticalAlignment="Top" Margin="5" Background="AliceBlue">
+                <Label Margin="2">Изменить информацию о пациенте:</Label>
+
+                <Grid Margin="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Grid.Row="0" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Фамилия</Label>
+                    <TextBox Grid.Row="0" Grid.Column="1" Height="20"
+                             Text="{Binding CurrentPacient.LastName, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="1" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Имя</Label>
+                    <TextBox Grid.Row="1" Grid.Column="1" Height="20"
+                             Text="{Binding CurrentPacient.Name, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="2" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Отчество</Label>
+                    <TextBox Grid.Row="2" Grid.Column="1" Height="20"
+                             Text="{Binding CurrentPacient.MiddleName, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                             IsEnabled="{Binding IsDoctorActive}"
+                             VerticalAlignment="Center"></TextBox>
+
+                    <Label Grid.Row="3" Grid.Column="0" Height="21" FontSize="10" VerticalAlignment="Center">Дата рождения</Label>
+                    <DatePicker Grid.Row="3" Grid.Column="1" Height="20"
+                                Text="{Binding CurrentPacient.Birthday, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" 
+                                IsEnabled="{Binding IsDoctorActive}"
+                                VerticalAlignment="Center"></DatePicker>
+                </Grid>
+
+                <Button Width="230" Height="20" Margin="2" Click="EditPacient_Click" IsEnabled="{Binding IsDoctorActive}">Изменить</Button>
+                <Button Width="230" Height="20" Margin="2" Click="ResetPacient_Click" IsEnabled="{Binding IsDoctorActive}">Сбросить</Button>
+            </StackPanel>
+        </DockPanel>
+
+        <DockPanel Grid.Row="1" Grid.ColumnSpan="3" Background="AliceBlue">
+            <Label FontSize="12" Content="{Binding SystemStatus}"></Label>
+        </DockPanel>
+    </Grid>
+</Window>
